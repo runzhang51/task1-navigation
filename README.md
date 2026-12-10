@@ -2,7 +2,7 @@
 
 这个程序用 EB-Navigation 提供任务，用 AI2-THOR 执行动作，再用同一套规则给不同策略计分。仓库为小组交接使用，正式策略对比尚待运行。
 
-- [完整交付包](task1-handoff.zip) 包含源码、安装脚本、任务清单、测试和示例轨迹。下载后解压。
+- [新版项目交接文档](task1-handoff/HANDOFF.md) 包含安装和复跑命令、实验结果及后续工作。源码位于 `task1-handoff/`。
 - [四步逐帧回放](navigation-replay.html) 下载后用浏览器打开，依次查看受阻、左转、前进和停止。
 - [策略模板](strategy_template.py) 可以直接查看代码。交付包内也有这份模板。
 
