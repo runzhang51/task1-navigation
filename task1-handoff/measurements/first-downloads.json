@@ -1,0 +1,22 @@
+{
+  "ai2thor_linux64": {
+    "build": "f0825767cd50d69f666c7f282e54abfe58f1e917",
+    "bytes": 807015297,
+    "seconds": 114.5,
+    "extract_seconds": 45.94434525600002,
+    "method": "Parallel byte ranges from the official S3 bucket, including retries, reassembly and SHA-256 verification. Earlier single-stream attempts timed out."
+  },
+  "smolvlm_256m_instruct": {
+    "revision": "03ba0073fef899ac2cac7e7f8c15e6711b5ff32f",
+    "weights_bytes": 513028808,
+    "weights_download_seconds": 87.867527,
+    "all_files_command_seconds": 101.0041059,
+    "method": "Downloaded the pinned revision from hf-mirror.com after direct Hugging Face access timed out. Weight SHA-256 matched the published pointer. The command duration includes a 404 for an optional standalone chat template."
+  },
+  "eb_navigation_base": {
+    "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+    "bytes": 45378,
+    "download_seconds": null,
+    "method": "Reused the existing project cache."
+  }
+}

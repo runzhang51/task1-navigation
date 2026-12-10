@@ -1,0 +1,2 @@
+task_id,scene,success,path_m,illegal_outputs,blocked_actions,invalid_actions,model_calls,early_stop,termination,rounds,final_distance_m
+eb-base-09,FloorPlan20,0,0.2500000000000018,0,1,1,0,1,stop,4,2.7465593859197353

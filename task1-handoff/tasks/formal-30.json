@@ -1,0 +1,727 @@
+{
+  "split": "formal",
+  "step_limit": 30,
+  "call_limit": 30,
+  "tasks": [
+    {
+      "id": "eb-base-06",
+      "scene": "FloorPlan17",
+      "instruction": "navigate to the Tomato in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 0.0,
+          "y": 0.9089995622634888,
+          "z": 2.1000001430511475
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Tomato|-00.51|+00.95|-00.49",
+        "type": "Tomato",
+        "position": {
+          "x": -0.5129496455192566,
+          "y": 0.9499425888061523,
+          "z": -0.49397602677345276
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 6,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-07",
+      "scene": "FloorPlan18",
+      "instruction": "navigate to the Toaster in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -1.2999999523162842,
+          "y": 0.9009996652603149,
+          "z": 3.5999999046325684
+        },
+        "yaw": 90.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Toaster|+01.47|+00.98|+04.71",
+        "type": "Toaster",
+        "position": {
+          "x": 1.4739712476730347,
+          "y": 0.981684684753418,
+          "z": 4.7149977684021
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 7,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-08",
+      "scene": "FloorPlan19",
+      "instruction": "navigate to the Lettuce in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -0.7999999523162842,
+          "y": 0.9023619890213013,
+          "z": -1.0
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Lettuce|-01.32|+00.99|-03.75",
+        "type": "Lettuce",
+        "position": {
+          "x": -1.3243786096572876,
+          "y": 0.9885435104370117,
+          "z": -3.7518551349639893
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 8,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-10",
+      "scene": "FloorPlan21",
+      "instruction": "navigate to the GarbageCan in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -0.30000001192092896,
+          "y": 0.8696960806846619,
+          "z": -1.1999999284744263
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "GarbageCan|-01.26|-00.03|-03.61",
+        "type": "GarbageCan",
+        "position": {
+          "x": -1.2610007524490356,
+          "y": -0.03129376471042633,
+          "z": -3.610995054244995
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 10,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-11",
+      "scene": "FloorPlan22",
+      "instruction": "navigate to the Kettle in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -0.19999992847442627,
+          "y": 0.9009991884231567,
+          "z": 0.9000000357627869
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Kettle|-02.62|+00.93|-00.72",
+        "type": "Kettle",
+        "position": {
+          "x": -2.6201133728027344,
+          "y": 0.9268901944160461,
+          "z": -0.7242916226387024
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 11,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-12",
+      "scene": "FloorPlan23",
+      "instruction": "navigate to the StoveBurner in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -1.100000023841858,
+          "y": 0.9009994864463806,
+          "z": -0.8999999761581421
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "StoveBurner|-01.52|+00.93|-03.75",
+        "type": "StoveBurner",
+        "position": {
+          "x": -1.5154999494552612,
+          "y": 0.9282000064849854,
+          "z": -3.7523000240325928
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 12,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-13",
+      "scene": "FloorPlan24",
+      "instruction": "navigate to the Pot in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -1.5,
+          "y": 0.9009992480278015,
+          "z": 2.9000000953674316
+        },
+        "yaw": 90.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Pot|+00.62|+00.85|+01.40",
+        "type": "Pot",
+        "position": {
+          "x": 0.619452178478241,
+          "y": 0.8477782011032104,
+          "z": 1.3980013132095337
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 13,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-14",
+      "scene": "FloorPlan25",
+      "instruction": "navigate to the Cup in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -0.8999999761581421,
+          "y": 0.9009992480278015,
+          "z": 2.700000047683716
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Cup|-02.68|+00.81|+00.77",
+        "type": "Cup",
+        "position": {
+          "x": -2.677137613296509,
+          "y": 0.812075674533844,
+          "z": 0.772007942199707
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 14,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-20",
+      "scene": "FloorPlan211",
+      "instruction": "navigate to the GarbageCan in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -1.100000023841858,
+          "y": 0.9009991884231567,
+          "z": 2.0
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "GarbageCan|-01.89|-00.03|-00.41",
+        "type": "GarbageCan",
+        "position": {
+          "x": -1.891257882118225,
+          "y": -0.02939411997795105,
+          "z": -0.4092106223106384
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 20,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-21",
+      "scene": "FloorPlan212",
+      "instruction": "navigate to the TissueBox in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 1.2000000476837158,
+          "y": 0.9009991884231567,
+          "z": -0.10000000149011612
+        },
+        "yaw": 90.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "TissueBox|+03.92|+00.87|+00.68",
+        "type": "TissueBox",
+        "position": {
+          "x": 3.917987108230591,
+          "y": 0.8691356182098389,
+          "z": 0.6810032725334167
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 21,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-22",
+      "scene": "FloorPlan213",
+      "instruction": "navigate to the Laptop in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 13.800000190734863,
+          "y": 0.9028512835502625,
+          "z": -0.699999988079071
+        },
+        "yaw": 0.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Laptop|+14.24|+00.73|+02.07",
+        "type": "Laptop",
+        "position": {
+          "x": 14.239668846130371,
+          "y": 0.7311163544654846,
+          "z": 2.0669896602630615
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 22,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-23",
+      "scene": "FloorPlan214",
+      "instruction": "navigate to the DeskLamp in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -1.1999999284744263,
+          "y": 0.9204407930374146,
+          "z": 3.5999999046325684
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "DeskLamp|-00.48|+00.61|+00.69",
+        "type": "DeskLamp",
+        "position": {
+          "x": -0.48394647240638733,
+          "y": 0.6126072406768799,
+          "z": 0.6914483308792114
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 23,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-24",
+      "scene": "FloorPlan215",
+      "instruction": "navigate to the Pillow in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -1.2999999523162842,
+          "y": 0.910965085029602,
+          "z": 7.199999809265137
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Pillow|-00.88|+00.55|+04.72",
+        "type": "Pillow",
+        "position": {
+          "x": -0.8750989437103271,
+          "y": 0.5495162010192871,
+          "z": 4.720698833465576
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 24,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-25",
+      "scene": "FloorPlan216",
+      "instruction": "navigate to the FloorLamp in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -2.9000000953674316,
+          "y": 0.9009991884231567,
+          "z": 0.5
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "FloorLamp|-04.57|+00.01|-01.62",
+        "type": "FloorLamp",
+        "position": {
+          "x": -4.56902551651001,
+          "y": 0.005961775779724121,
+          "z": -1.6160376071929932
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 25,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-26",
+      "scene": "FloorPlan217",
+      "instruction": "navigate to the DeskLamp in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -2.3999998569488525,
+          "y": 0.9011412858963013,
+          "z": 3.700000047683716
+        },
+        "yaw": 90.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "DeskLamp|+00.02|+00.70|+04.68",
+        "type": "DeskLamp",
+        "position": {
+          "x": 0.015217547304928303,
+          "y": 0.7049700021743774,
+          "z": 4.677003383636475
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 26,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-27",
+      "scene": "FloorPlan218",
+      "instruction": "navigate to the GarbageCan in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -4.700000286102295,
+          "y": 0.9008399248123169,
+          "z": 3.700000047683716
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "GarbageCan|-07.10|-00.04|+02.30",
+        "type": "GarbageCan",
+        "position": {
+          "x": -7.102658271789551,
+          "y": -0.04435938596725464,
+          "z": 2.2950239181518555
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 27,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-40",
+      "scene": "FloorPlan311",
+      "instruction": "navigate to the Laptop in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 0.6000000238418579,
+          "y": 0.9101201295852661,
+          "z": 4.099999904632568
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Laptop|+02.58|+00.81|+02.42",
+        "type": "Laptop",
+        "position": {
+          "x": 2.5849783420562744,
+          "y": 0.8105512857437134,
+          "z": 2.4182705879211426
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 40,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-41",
+      "scene": "FloorPlan312",
+      "instruction": "navigate to the AlarmClock in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 1.8000000715255737,
+          "y": 0.9009992480278015,
+          "z": 0.800000011920929
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "AlarmClock|+00.34|+00.67|-01.68",
+        "type": "AlarmClock",
+        "position": {
+          "x": 0.33674636483192444,
+          "y": 0.6687681078910828,
+          "z": -1.676675796508789
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 41,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-42",
+      "scene": "FloorPlan313",
+      "instruction": "navigate to the Box in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -0.5,
+          "y": 0.9009991884231567,
+          "z": -1.0
+        },
+        "yaw": 90.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Box|+01.54|+01.65|+00.69",
+        "type": "Box",
+        "position": {
+          "x": 1.5361363887786865,
+          "y": 1.6517648696899414,
+          "z": 0.691978394985199
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 42,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-43",
+      "scene": "FloorPlan314",
+      "instruction": "navigate to the AlarmClock in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 1.5,
+          "y": 0.9009991884231567,
+          "z": 2.1000001430511475
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "AlarmClock|+02.19|+00.83|-00.82",
+        "type": "AlarmClock",
+        "position": {
+          "x": 2.192049026489258,
+          "y": 0.8336142301559448,
+          "z": -0.8190637230873108
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 43,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-44",
+      "scene": "FloorPlan315",
+      "instruction": "navigate to the Mug in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -2.5999999046325684,
+          "y": 0.9092894792556763,
+          "z": -2.799999952316284
+        },
+        "yaw": 90.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Mug|-00.21|+00.79|-03.88",
+        "type": "Mug",
+        "position": {
+          "x": -0.2083614468574524,
+          "y": 0.7903317809104919,
+          "z": -3.8824853897094727
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 44,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-45",
+      "scene": "FloorPlan316",
+      "instruction": "navigate to the Book in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 1.4000000953674316,
+          "y": 0.9019328355789185,
+          "z": 0.10000000149011612
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Book|+00.45|+00.69|-02.25",
+        "type": "Book",
+        "position": {
+          "x": 0.4525811970233917,
+          "y": 0.6873252391815186,
+          "z": -2.2466113567352295
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 45,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-46",
+      "scene": "FloorPlan317",
+      "instruction": "navigate to the LaundryHamper in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -0.5,
+          "y": 0.9019261598587036,
+          "z": 0.5
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "LaundryHamper|-01.57|+00.00|-01.93",
+        "type": "LaundryHamper",
+        "position": {
+          "x": -1.565004825592041,
+          "y": 0.0010171830654144287,
+          "z": -1.92799711227417
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 46,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    },
+    {
+      "id": "eb-base-47",
+      "scene": "FloorPlan318",
+      "instruction": "navigate to the Laptop in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 0.800000011920929,
+          "y": 0.9017602205276489,
+          "z": 2.200000047683716
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Laptop|+01.80|+00.70|-00.63",
+        "type": "Laptop",
+        "position": {
+          "x": 1.7998236417770386,
+          "y": 0.7006639242172241,
+          "z": -0.6268681287765503
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 47,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      }
+    }
+  ]
+}

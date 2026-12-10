@@ -1,0 +1,34 @@
+{
+  "task_ids": [
+    "eb-base-09"
+  ],
+  "strategy": "examples/collision.py",
+  "task_manifest": "EB base cache",
+  "task_file_sha256": null,
+  "step_limit": 20,
+  "call_limit": 20,
+  "sources_sha256": {
+    "nav/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "nav/__main__.py": "749db366f5a18b4d99746598d9821c2a29fff8e44e3411b391937dcfa75ac9bc",
+    "nav/backends.py": "9bbb4a9f72dade5e6453d59b8205090eeabfd13e7618f055b25b04ba19af8829",
+    "nav/core.py": "39111a936890deec390f9cfa342e21484e2fc908d1e85b64314d35c0fe1adc90",
+    "nav/curate.py": "6d4c4db98c91195ac030f391b4925c6c92bc00ee190b66d73efc5b4200b57483",
+    "nav/evaluate.py": "014b249eafdba5503da44f96e7a89614956e5b085890f1b89b9ced18947d3451",
+    "nav/prepare.py": "e9d3678736fb43ff9390bd9a9606ab4f136c0119e4b76ec445e68dc7af82294d",
+    "nav/probe.py": "343803ab696a172b76509e3262d376c879734d756da5a0180041fccf6e324e4a",
+    "nav/strategies/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "nav/strategies/c.py": "bec99405c656906cedf7c0031ebd15c997f04dcf0583d0e2fabe73a43b3419a4",
+    "nav/strategies/fixed.py": "56162b30628ca651b725bfd7d7b19f83433aa268de127f143221f58ab3b8503f",
+    "nav/tasks.py": "da8f44dcc4f87587649a203a1c36eb112351ac713812d1d1d668f4eb7496002f"
+  },
+  "strategy_sha256": "025afd9a2e5121adce25887dce9d1e4e006974267528f8ec819f45c3b024853d",
+  "python": "3.10.12",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "ai2thor": {
+    "package": "5.0.0",
+    "build": "f0825767cd50d69f666c7f282e54abfe58f1e917",
+    "platform": "Linux64",
+    "startup_seconds": 8.209391319999895
+  },
+  "model": null
+}

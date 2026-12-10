@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>导航逐步回放</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, "Microsoft YaHei", sans-serif; color: #18222a; background: #eff3f4; }
+  body { margin: 0; }
+  main { max-width: 52rem; padding: 2rem 1rem 3rem; margin: auto; }
+  h1 { margin: 0; font-size: clamp(1.7rem, 5vw, 2.35rem); }
+  p { margin: .65rem 0; }
+  #instruction { color: #43565d; overflow-wrap: anywhere; }
+  nav { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.3rem; }
+  button { font: inherit; padding: .57rem .85rem; border: 1px solid #b5c5c8; border-radius: .5rem; background: #fff; color: inherit; cursor: pointer; }
+  button[aria-current="step"], #play { border-color: #175b55; background: #175b55; color: #fff; }
+  button:focus-visible { outline: 3px solid #287a74; outline-offset: 3px; }
+  button:disabled { opacity: .5; cursor: default; }
+  section { background: #fff; border-radius: .85rem; padding: 1rem; margin-top: 1rem; border: 1px solid #cbd7d9; }
+  h2 { margin: 0; font-size: 1.35rem; }
+  #metrics, #detail { color: #43565d; }
+  #detail { overflow-wrap: anywhere; }
+  .frames { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; margin-top: 1rem; }
+  figure { margin: 0; }
+  figcaption { margin-bottom: .42rem; font-weight: 650; }
+  img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #e1e8e9; border-radius: .45rem; }
+  .controls { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1rem; }
+  @media (max-width: 520px) { .frames { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>导航逐步回放</h1>
+  <p id="instruction"></p>
+  <nav id="rounds" aria-label="选择动作"></nav>
+  <section aria-label="当前动作">
+    <div aria-live="polite">
+      <h2 id="status"></h2>
+      <p id="metrics"></p>
+      <p id="detail" hidden></p>
+    </div>
+    <div class="frames">
+      <figure><figcaption>动作前</figcaption><img id="before" alt="执行动作前的相机画面"></figure>
+      <figure><figcaption>动作后</figcaption><img id="after" alt="执行动作后的相机画面"></figure>
+    </div>
+    <div class="controls">
+      <button id="prev" type="button">上一步</button>
+      <button id="next" type="button">下一步</button>
+      <button id="play" type="button">自动播放（每步 3 秒）</button>
+    </div>
+  </section>
+</main>
+<script id="replay-data" type="application/json">__NAV_REPLAY_DATA__</script>
+<script>
+  const byId = (id) => document.getElementById(id);
+  const {instruction, steps, images} = JSON.parse(byId('replay-data').textContent);
+  let index = 0;
+  let timer = null;
+  byId('instruction').textContent = instruction;
+
+  const roundButtons = steps.map((step, position) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = `${step.round}. ${step.action}${step.feedback === 'blocked' ? '受阻' : ''}`;
+    button.addEventListener('click', () => show(position));
+    byId('rounds').append(button);
+    return button;
+  });
+
+  function pause() {
+    clearInterval(timer);
+    timer = null;
+    byId('play').textContent = '自动播放（每步 3 秒）';
+  }
+
+  function show(position, manual = true) {
+    if (manual) pause();
+    index = position;
+    const step = steps[index];
+    byId('status').textContent = `第 ${step.round} 步 · ${step.action} · ${step.status}`;
+    byId('metrics').textContent = `位移 ${step.distance.toFixed(2)} 米　朝向 ${Math.round(step.yawBefore)}° → ${Math.round(step.yawAfter)}°`;
+    byId('detail').textContent = step.detail;
+    byId('detail').hidden = !step.detail;
+    byId('before').src = images[step.before];
+    byId('after').src = images[step.after];
+    roundButtons.forEach((button, i) => button.setAttribute('aria-current', i === index ? 'step' : 'false'));
+    byId('prev').disabled = index === 0;
+    byId('next').disabled = index === steps.length - 1;
+    if (index === steps.length - 1) pause();
+  }
+
+  byId('prev').addEventListener('click', () => show(index - 1));
+  byId('next').addEventListener('click', () => show(index + 1));
+  byId('play').disabled = steps.length < 2;
+  byId('play').addEventListener('click', () => {
+    if (timer !== null) { pause(); return; }
+    if (index === steps.length - 1) show(0);
+    byId('play').textContent = '暂停';
+    timer = setInterval(() => show(index + 1, false), 3000);
+  });
+  show(0);
+</script>
+</body>
+</html>

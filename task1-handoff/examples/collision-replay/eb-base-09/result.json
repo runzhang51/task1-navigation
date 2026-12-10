@@ -1,0 +1,10 @@
+{
+  "termination": "stop",
+  "rounds": 4,
+  "step_limit": 20,
+  "call_limit": 20,
+  "model_calls": 0,
+  "error": null,
+  "reset_seconds": 0.8925481620001392,
+  "elapsed_seconds": 1.5151690440000039
+}

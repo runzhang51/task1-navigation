@@ -1,0 +1,30 @@
+{
+  "id": "eb-base-09",
+  "scene": "FloorPlan20",
+  "instruction": "navigate to the Toaster in the room and be as close as possible to it",
+  "start": {
+    "position": {
+      "x": -1.0,
+      "y": 0.9009991884231567,
+      "z": 0.20000004768371582
+    },
+    "yaw": 180.0,
+    "horizon": 0.0
+  },
+  "target": {
+    "object_ids": "Toaster|+00.78|+00.90|-02.08",
+    "type": "Toaster",
+    "position": {
+      "x": 0.7800703644752502,
+      "y": 0.9000223278999329,
+      "z": -2.080893039703369
+    }
+  },
+  "arrival_m": 1.0,
+  "source": {
+    "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+    "split": "base",
+    "index": 9,
+    "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+  }
+}

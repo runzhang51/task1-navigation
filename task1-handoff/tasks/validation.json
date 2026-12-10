@@ -1,0 +1,2368 @@
+{
+  "build": "f0825767cd50d69f666c7f282e54abfe58f1e917",
+  "step_limit": 20,
+  "accepted": {
+    "eb-base-00": {
+      "actual_start": {
+        "position": {
+          "x": -1.5,
+          "y": 0.9009991884231567,
+          "z": -0.9000000357627869
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.7500001192092896,
+          "y": 0.9009991884231567,
+          "z": -0.9000000953674316
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.8704765293683745,
+      "arrival_distance_m": 0.8382242663261055,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-01": {
+      "actual_start": {
+        "position": {
+          "x": 0.6000000238418579,
+          "y": 0.9799999594688416,
+          "z": 2.9000000953674316
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.1000000387430191,
+          "y": 0.9799999594688416,
+          "z": 1.1500000953674316
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.5206743305362673,
+      "arrival_distance_m": 0.9768725263266755,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-02": {
+      "actual_start": {
+        "position": {
+          "x": -1.2999999523162842,
+          "y": 0.8995019197463989,
+          "z": 3.0
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -3.049999952316284,
+          "y": 0.8995019197463989,
+          "z": 2.5
+        },
+        "yaw": 180.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.5925409116367537,
+      "arrival_distance_m": 0.9066290023511556,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-03": {
+      "actual_start": {
+        "position": {
+          "x": -0.10000000149011612,
+          "y": 0.9009991884231567,
+          "z": 2.5
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.649999737739563,
+          "y": 0.9009991884231567,
+          "z": 0.24999988079071045
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.9379323625823996,
+      "arrival_distance_m": 0.9050088406935536,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-04": {
+      "actual_start": {
+        "position": {
+          "x": -0.19999992847442627,
+          "y": 0.914953351020813,
+          "z": 2.799999952316284
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -2.450000047683716,
+          "y": 0.914953351020813,
+          "z": 2.799999952316284
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.9746608338317997,
+      "arrival_distance_m": 0.8143107865825717,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-05": {
+      "actual_start": {
+        "position": {
+          "x": 0.7000000476837158,
+          "y": 0.9037266969680786,
+          "z": 2.700000047683716
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.4500000476837158,
+          "y": 0.9037266969680786,
+          "z": 0.7000001072883606
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.556095568529216,
+      "arrival_distance_m": 0.9514448486282949,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-06": {
+      "actual_start": {
+        "position": {
+          "x": 0.0,
+          "y": 0.9089995622634888,
+          "z": 2.1000001430511475
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -1.7484556735780643e-07,
+          "y": 0.9089995622634888,
+          "z": 0.10000014305114746
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.6442068202877462,
+      "arrival_distance_m": 0.7848087982329965,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-07": {
+      "actual_start": {
+        "position": {
+          "x": -1.2999999523162842,
+          "y": 0.9009996652603149,
+          "z": 3.5999999046325684
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.7000001668930054,
+          "y": 0.9009996652603149,
+          "z": 4.349999904632568
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.989671629891952,
+      "arrival_distance_m": 0.8557188057067158,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-08": {
+      "actual_start": {
+        "position": {
+          "x": -0.7999999523162842,
+          "y": 0.9023619890213013,
+          "z": -1.0
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -1.0499999523162842,
+          "y": 0.9023619890213013,
+          "z": -3.0
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.801371032209484,
+      "arrival_distance_m": 0.8003560405069547,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-09": {
+      "actual_start": {
+        "position": {
+          "x": -1.0,
+          "y": 0.9009991884231567,
+          "z": 0.20000004768371582
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.24999961256980896,
+          "y": 0.9009991884231567,
+          "z": -1.2999999523162842
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.8932894391286257,
+      "arrival_distance_m": 0.9438056028412489,
+      "target_visible_at_start": true,
+      "first_move_blocked": true,
+      "verified_actions": [
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-10": {
+      "actual_start": {
+        "position": {
+          "x": -0.30000001192092896,
+          "y": 0.8696960806846619,
+          "z": -1.1999999284744263
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -0.30000028014183044,
+          "y": 0.8696960806846619,
+          "z": -3.4499998092651367
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.5954614078781852,
+      "arrival_distance_m": 0.9743928246250565,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-11": {
+      "actual_start": {
+        "position": {
+          "x": -0.19999992847442627,
+          "y": 0.9009991884231567,
+          "z": 0.9000000357627869
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -1.9500000476837158,
+          "y": 0.9009991884231567,
+          "z": -0.10000002384185791
+        },
+        "yaw": 180.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.914665070805098,
+      "arrival_distance_m": 0.9158558122490612,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-12": {
+      "actual_start": {
+        "position": {
+          "x": -1.100000023841858,
+          "y": 0.9009994864463806,
+          "z": -0.8999999761581421
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -1.100000023841858,
+          "y": 0.9009994864463806,
+          "z": -2.9000000953674316
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.8824045086159122,
+      "arrival_distance_m": 0.9481852965467154,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-13": {
+      "actual_start": {
+        "position": {
+          "x": -1.5,
+          "y": 0.9009992480278015,
+          "z": 2.9000000953674316
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 8.940696716308594e-08,
+          "y": 0.9009992480278015,
+          "z": 2.1500000953674316
+        },
+        "yaw": 180.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.597706272552763,
+      "arrival_distance_m": 0.9742807906459652,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-14": {
+      "actual_start": {
+        "position": {
+          "x": -0.8999999761581421,
+          "y": 0.9009992480278015,
+          "z": 2.700000047683716
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -2.1499998569488525,
+          "y": 0.9009992480278015,
+          "z": 1.4500000476837158
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.622093007530892,
+      "arrival_distance_m": 0.8588058623844392,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-15": {
+      "actual_start": {
+        "position": {
+          "x": -0.3999999761581421,
+          "y": 0.9015907645225525,
+          "z": 1.2000000476837158
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -2.1500000953674316,
+          "y": 0.9015907645225525,
+          "z": 1.7000000476837158
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.5325689964011757,
+      "arrival_distance_m": 0.9382316001350833,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-16": {
+      "actual_start": {
+        "position": {
+          "x": 0.19999998807907104,
+          "y": 0.9009998440742493,
+          "z": -0.7000000476837158
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 1.2000000476837158,
+          "y": 0.9009998440742493,
+          "z": 0.7999998331069946
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.750297050373769,
+      "arrival_distance_m": 0.9561168799281727,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-17": {
+      "actual_start": {
+        "position": {
+          "x": -2.8000001907348633,
+          "y": 0.9009982347488403,
+          "z": -1.7000000476837158
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -1.8000001907348633,
+          "y": 0.9009982347488403,
+          "z": -2.950000047683716
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.539337607662411,
+      "arrival_distance_m": 0.9482430537545263,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-18": {
+      "actual_start": {
+        "position": {
+          "x": 0.0,
+          "y": 0.9317981004714966,
+          "z": 1.399999976158142
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -0.5000004172325134,
+          "y": 0.9317981004714966,
+          "z": -0.6000000238418579
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.800935962688674,
+      "arrival_distance_m": 0.9480949685160862,
+      "target_visible_at_start": true,
+      "first_move_blocked": true,
+      "verified_actions": [
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-19": {
+      "actual_start": {
+        "position": {
+          "x": 0.800000011920929,
+          "y": 0.9277887344360352,
+          "z": 1.399999976158142
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 2.5500001907348633,
+          "y": 0.9277887344360352,
+          "z": 1.399999976158142
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.5149512209783134,
+      "arrival_distance_m": 0.9669642198829732,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-20": {
+      "actual_start": {
+        "position": {
+          "x": -1.100000023841858,
+          "y": 0.9009991884231567,
+          "z": 2.0
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -1.100000023841858,
+          "y": 0.9009991884231567,
+          "z": 0.0
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.535820344767846,
+      "arrival_distance_m": 0.890809930173639,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-21": {
+      "actual_start": {
+        "position": {
+          "x": 1.2000000476837158,
+          "y": 0.9009991884231567,
+          "z": -0.10000000149011612
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 3.450000047683716,
+          "y": 0.9009991884231567,
+          "z": -0.10000026971101761
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.827970964372817,
+      "arrival_distance_m": 0.9104825214344636,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-22": {
+      "actual_start": {
+        "position": {
+          "x": 13.800000190734863,
+          "y": 0.9028512835502625,
+          "z": -0.699999988079071
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 13.550000190734863,
+          "y": 0.9028512835502625,
+          "z": 1.5499999523162842
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.801703096434348,
+      "arrival_distance_m": 0.861928774527189,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-23": {
+      "actual_start": {
+        "position": {
+          "x": -1.1999999284744263,
+          "y": 0.9204403758049011,
+          "z": 3.5999999046325684
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -0.6999999284744263,
+          "y": 0.9204403758049011,
+          "z": 1.5999999046325684
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.9953972706688026,
+      "arrival_distance_m": 0.9338870692158906,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-24": {
+      "actual_start": {
+        "position": {
+          "x": -1.2999999523162842,
+          "y": 0.910965085029602,
+          "z": 7.199999809265137
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -1.2999999523162842,
+          "y": 0.910965085029602,
+          "z": 5.449999809265137
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.515447116461607,
+      "arrival_distance_m": 0.8440502238709203,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-25": {
+      "actual_start": {
+        "position": {
+          "x": -2.9000000953674316,
+          "y": 0.9009991884231567,
+          "z": 0.5
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -3.9000000953674316,
+          "y": 0.9009991884231567,
+          "z": -0.9999997615814209
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.6950437865599155,
+      "arrival_distance_m": 0.9094490867336947,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-26": {
+      "actual_start": {
+        "position": {
+          "x": -2.3999998569488525,
+          "y": 0.9011412858963013,
+          "z": 3.700000047683716
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -0.8999998569488525,
+          "y": 0.9011412858963013,
+          "z": 4.449999809265137
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.605342708411542,
+      "arrival_distance_m": 0.9429493728861545,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-27": {
+      "actual_start": {
+        "position": {
+          "x": -4.700000286102295,
+          "y": 0.9008399248123169,
+          "z": 3.700000047683716
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -6.450000286102295,
+          "y": 0.9008399248123169,
+          "z": 2.950000047683716
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.783293610228908,
+      "arrival_distance_m": 0.9246384031273428,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-28": {
+      "actual_start": {
+        "position": {
+          "x": -4.0,
+          "y": 0.9010564088821411,
+          "z": 2.799999952316284
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -3.25,
+          "y": 0.9010564088821411,
+          "z": 0.5499999523162842
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.973364756727833,
+      "arrival_distance_m": 0.9600666561977269,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-29": {
+      "actual_start": {
+        "position": {
+          "x": -2.700000047683716,
+          "y": 0.9096194505691528,
+          "z": 0.6000000238418579
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -4.700000286102295,
+          "y": 0.9096194505691528,
+          "z": 0.3500000238418579
+        },
+        "yaw": 180.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.655050406578268,
+      "arrival_distance_m": 0.8687345313832332,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-30": {
+      "actual_start": {
+        "position": {
+          "x": -1.7999999523162842,
+          "y": 0.9984914064407349,
+          "z": -0.30000001192092896
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -0.2999999225139618,
+          "y": 0.9984914064407349,
+          "z": -1.0500001907348633
+        },
+        "yaw": 180.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.621804380146996,
+      "arrival_distance_m": 0.9573476649494481,
+      "target_visible_at_start": true,
+      "first_move_blocked": true,
+      "verified_actions": [
+        "LEFT",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-31": {
+      "actual_start": {
+        "position": {
+          "x": 1.4000000953674316,
+          "y": 0.9009992480278015,
+          "z": 0.800000011920929
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 1.4000000953674316,
+          "y": 0.9009992480278015,
+          "z": -1.4500000476837158
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.9892238200204346,
+      "arrival_distance_m": 0.7446754316769069,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-32": {
+      "actual_start": {
+        "position": {
+          "x": -1.2000000476837158,
+          "y": 0.9009991884231567,
+          "z": 0.5
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.5500000715255737,
+          "y": 0.9009991884231567,
+          "z": -0.2500002086162567
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.7959692510254963,
+      "arrival_distance_m": 0.8922620945974324,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-33": {
+      "actual_start": {
+        "position": {
+          "x": 1.2000000476837158,
+          "y": 0.9283229112625122,
+          "z": -0.8000000715255737
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 2.200000047683716,
+          "y": 0.9283229112625122,
+          "z": 1.1999999284744263
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.9782496945526784,
+      "arrival_distance_m": 0.9772982902940972,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-34": {
+      "actual_start": {
+        "position": {
+          "x": -1.399999976158142,
+          "y": 0.906817615032196,
+          "z": 2.700000047683716
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -2.3999998569488525,
+          "y": 0.906817615032196,
+          "z": 0.9500000476837158
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.9530575743870777,
+      "arrival_distance_m": 0.9376075131473387,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-35": {
+      "actual_start": {
+        "position": {
+          "x": -2.4000000953674316,
+          "y": 0.9009991884231567,
+          "z": -0.8000000715255737
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -0.40000006556510925,
+          "y": 0.9009991884231567,
+          "z": -1.0500000715255737
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.7177880074144625,
+      "arrival_distance_m": 0.8443521931699431,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-36": {
+      "actual_start": {
+        "position": {
+          "x": -4.199999809265137,
+          "y": 0.9270526170730591,
+          "z": 2.0999999046325684
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -2.9499998092651367,
+          "y": 0.9270526170730591,
+          "z": 0.8499999046325684
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.5684530137988166,
+      "arrival_distance_m": 0.8011019896667474,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-37": {
+      "actual_start": {
+        "position": {
+          "x": -2.0,
+          "y": 0.8938637971878052,
+          "z": 2.9000000953674316
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -1.0,
+          "y": 0.8938637971878052,
+          "z": 4.150000095367432
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.5211459665255167,
+      "arrival_distance_m": 0.9359759405216245,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-38": {
+      "actual_start": {
+        "position": {
+          "x": -4.5,
+          "y": 0.9220515489578247,
+          "z": 4.400000095367432
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -3.75,
+          "y": 0.9220515489578247,
+          "z": 2.9000000953674316
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.542463643510863,
+      "arrival_distance_m": 0.9393754199263338,
+      "target_visible_at_start": true,
+      "first_move_blocked": true,
+      "verified_actions": [
+        "RIGHT",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-39": {
+      "actual_start": {
+        "position": {
+          "x": -4.400000095367432,
+          "y": 0.9082556962966919,
+          "z": 2.5999999046325684
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -5.150000095367432,
+          "y": 0.9082556962966919,
+          "z": 1.0999999046325684
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.647559273455114,
+      "arrival_distance_m": 0.9773502603703359,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-40": {
+      "actual_start": {
+        "position": {
+          "x": 0.6000000238418579,
+          "y": 0.9101201295852661,
+          "z": 4.099999904632568
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 1.850000023841858,
+          "y": 0.9101201295852661,
+          "z": 2.0999999046325684
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.601605738475377,
+      "arrival_distance_m": 0.8009303066348956,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-41": {
+      "actual_start": {
+        "position": {
+          "x": 1.8000000715255737,
+          "y": 0.9009992480278015,
+          "z": 0.800000011920929
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.30000007152557373,
+          "y": 0.9009992480278015,
+          "z": -0.6999996304512024
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.8766359641452204,
+      "arrival_distance_m": 0.9773671896563251,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-42": {
+      "actual_start": {
+        "position": {
+          "x": -0.5,
+          "y": 0.9009991884231567,
+          "z": -1.0
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.7500001192092896,
+          "y": 0.9009991884231567,
+          "z": 0.24999994039535522
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.647384045204889,
+      "arrival_distance_m": 0.9018620674216841,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-43": {
+      "actual_start": {
+        "position": {
+          "x": 1.5,
+          "y": 0.9009991884231567,
+          "z": 2.1000001430511475
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 1.5,
+          "y": 0.9009991884231567,
+          "z": -0.14999985694885254
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.9999776181931646,
+      "arrival_distance_m": 0.9625893787263966,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-44": {
+      "actual_start": {
+        "position": {
+          "x": -2.5999999046325684,
+          "y": 0.9092894792556763,
+          "z": -2.799999952316284
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -0.5999999046325684,
+          "y": 0.9092894792556763,
+          "z": -3.049999952316284
+        },
+        "yaw": 180.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.6252065128056605,
+      "arrival_distance_m": 0.9200068940394955,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-45": {
+      "actual_start": {
+        "position": {
+          "x": 1.4000000953674316,
+          "y": 0.9019328355789185,
+          "z": 0.10000000149011612
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.3999999463558197,
+          "y": 0.9019328355789185,
+          "z": -1.3999998569488525
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.530649607411432,
+      "arrival_distance_m": 0.8482427833423074,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-46": {
+      "actual_start": {
+        "position": {
+          "x": -0.5,
+          "y": 0.9019261598587036,
+          "z": 0.5
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -1.5,
+          "y": 0.9019261598587036,
+          "z": -0.9999997615814209
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.651302558318466,
+      "arrival_distance_m": 0.9302713100182186,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-47": {
+      "actual_start": {
+        "position": {
+          "x": 0.800000011920929,
+          "y": 0.9017602205276489,
+          "z": 2.200000047683716
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 1.0499999523162842,
+          "y": 0.9017602205276489,
+          "z": -0.29999998211860657
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.9984714402345802,
+      "arrival_distance_m": 0.8179720964532573,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-48": {
+      "actual_start": {
+        "position": {
+          "x": 0.3999999761581421,
+          "y": 0.9020015001296997,
+          "z": -0.8999999761581421
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 1.899999976158142,
+          "y": 0.9020015001296997,
+          "z": 0.3500000238418579
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.88898360522219,
+      "arrival_distance_m": 0.939459261408625,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-49": {
+      "actual_start": {
+        "position": {
+          "x": -0.8000000715255737,
+          "y": 0.9017602205276489,
+          "z": 0.6000000238418579
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.9500000476837158,
+          "y": 0.9017602205276489,
+          "z": 1.350000023841858
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.7041575743285424,
+      "arrival_distance_m": 0.8002315339268068,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-50": {
+      "actual_start": {
+        "position": {
+          "x": 3.4000000953674316,
+          "y": 0.9009991884231567,
+          "z": 1.2000000476837158
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 3.4000000953674316,
+          "y": 0.9009991884231567,
+          "z": -0.5499999523162842
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.588948669531402,
+      "arrival_distance_m": 0.8472942261249262,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-51": {
+      "actual_start": {
+        "position": {
+          "x": 0.09999996423721313,
+          "y": 0.9017602801322937,
+          "z": 1.899999976158142
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 1.850000023841858,
+          "y": 0.9017602801322937,
+          "z": 1.899999976158142
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.656421439633055,
+      "arrival_distance_m": 0.9193209953032428,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-52": {
+      "actual_start": {
+        "position": {
+          "x": 1.0,
+          "y": 0.9009991884231567,
+          "z": -0.4000000059604645
+        },
+        "yaw": 0.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 2.0,
+          "y": 0.9009991884231567,
+          "z": 1.350000023841858
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.781703363231628,
+      "arrival_distance_m": 0.8426618836014221,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-53": {
+      "actual_start": {
+        "position": {
+          "x": 1.399999976158142,
+          "y": 0.9020034074783325,
+          "z": -0.4000000059604645
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.6499996781349182,
+          "y": 0.9020034074783325,
+          "z": -1.8999998569488525
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.5183710983624072,
+      "arrival_distance_m": 0.8628300098875151,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-54": {
+      "actual_start": {
+        "position": {
+          "x": 3.200000047683716,
+          "y": 0.9497443437576294,
+          "z": 0.30000001192092896
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 1.9500000476837158,
+          "y": 0.9497443437576294,
+          "z": -1.2000000476837158
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.8260714809014194,
+      "arrival_distance_m": 0.8754446503034637,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-55": {
+      "actual_start": {
+        "position": {
+          "x": 1.0,
+          "y": 0.8994580507278442,
+          "z": -0.4000000059604645
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 2.25,
+          "y": 0.8994580507278442,
+          "z": -1.899999976158142
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.769021909608917,
+      "arrival_distance_m": 0.8715391928336684,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-56": {
+      "actual_start": {
+        "position": {
+          "x": -0.20000000298023224,
+          "y": 0.9009992480278015,
+          "z": 0.20000000298023224
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -0.7000001668930054,
+          "y": 0.9009992480278015,
+          "z": -2.049999952316284
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.9194325855853807,
+      "arrival_distance_m": 0.87175510344908,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-57": {
+      "actual_start": {
+        "position": {
+          "x": 1.600000023841858,
+          "y": 0.9009991884231567,
+          "z": 0.699999988079071
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 2.5999999046325684,
+          "y": 0.9009991884231567,
+          "z": -0.8000000715255737
+        },
+        "yaw": 90.00000762939453,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.66082918340946,
+      "arrival_distance_m": 0.8783308431019433,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-58": {
+      "actual_start": {
+        "position": {
+          "x": 1.5,
+          "y": 0.9009991884231567,
+          "z": -1.2000000476837158
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -8.940696716308594e-08,
+          "y": 0.9009991884231567,
+          "z": 0.29999983310699463
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.9295551476957042,
+      "arrival_distance_m": 0.8157116234354594,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-59": {
+      "actual_start": {
+        "position": {
+          "x": -0.699999988079071,
+          "y": 0.9009991884231567,
+          "z": 0.40000003576278687
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -0.699999988079071,
+          "y": 0.9009991884231567,
+          "z": -2.0999999046325684
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.859352279197634,
+      "arrival_distance_m": 0.9614910444505989,
+      "target_visible_at_start": true,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-00-reverse-view": {
+      "actual_start": {
+        "position": {
+          "x": -1.5,
+          "y": 0.9009991884231567,
+          "z": -0.9000000357627869
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": 0.7500001192092896,
+          "y": 0.9009991884231567,
+          "z": -0.9000000953674316
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "start_distance_m": 2.8704765293683745,
+      "arrival_distance_m": 0.8382242663261055,
+      "target_visible_at_start": false,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "LEFT",
+        "LEFT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    },
+    "eb-base-02-reverse-view": {
+      "actual_start": {
+        "position": {
+          "x": -1.2999999523162842,
+          "y": 0.8995019197463989,
+          "z": 3.0
+        },
+        "yaw": 90.0,
+        "horizon": -0.0
+      },
+      "actual_arrival": {
+        "position": {
+          "x": -3.049999952316284,
+          "y": 0.8995019197463989,
+          "z": 2.5
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "start_distance_m": 2.5925409116367537,
+      "arrival_distance_m": 0.9066290023511556,
+      "target_visible_at_start": false,
+      "first_move_blocked": false,
+      "verified_actions": [
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "RIGHT",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "FORWARD",
+        "STOP"
+      ]
+    }
+  },
+  "rejected": []
+}

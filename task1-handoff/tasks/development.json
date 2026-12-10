@@ -1,0 +1,257 @@
+{
+  "split": "development",
+  "step_limit": 20,
+  "call_limit": 20,
+  "tasks": [
+    {
+      "id": "eb-base-09",
+      "scene": "FloorPlan20",
+      "instruction": "navigate to the Toaster in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -1.0,
+          "y": 0.9009991884231567,
+          "z": 0.20000004768371582
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Toaster|+00.78|+00.90|-02.08",
+        "type": "Toaster",
+        "position": {
+          "x": 0.7800703644752502,
+          "y": 0.9000223278999329,
+          "z": -2.080893039703369
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 9,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      },
+      "development_case": "blocked"
+    },
+    {
+      "id": "eb-base-18",
+      "scene": "FloorPlan29",
+      "instruction": "navigate to the Kettle in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 0.0,
+          "y": 0.9317981004714966,
+          "z": 1.399999976158142
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Kettle|+00.01|+01.06|-01.40",
+        "type": "Kettle",
+        "position": {
+          "x": 0.007346689701080322,
+          "y": 1.0550602674484253,
+          "z": -1.4009263515472412
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 18,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      },
+      "development_case": "blocked"
+    },
+    {
+      "id": "eb-base-00-reverse-view",
+      "scene": "FloorPlan11",
+      "instruction": "navigate to the Bread in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -1.5,
+          "y": 0.9009991884231567,
+          "z": -0.9000000357627869
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Bread|+01.30|+00.98|-01.53",
+        "type": "Bread",
+        "position": {
+          "x": 1.2998923063278198,
+          "y": 0.9787495732307434,
+          "z": -1.5326441526412964
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 0,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a",
+        "development_yaw_offset_degrees": 180
+      },
+      "development_case": "hidden"
+    },
+    {
+      "id": "eb-base-02-reverse-view",
+      "scene": "FloorPlan13",
+      "instruction": "navigate to the Toaster in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -1.2999999523162842,
+          "y": 0.8995019197463989,
+          "z": 3.0
+        },
+        "yaw": 90.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Toaster|-03.58|+00.91|+01.76",
+        "type": "Toaster",
+        "position": {
+          "x": -3.5786383152008057,
+          "y": 0.9123042225837708,
+          "z": 1.763442039489746
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 2,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a",
+        "development_yaw_offset_degrees": 180
+      },
+      "development_case": "hidden"
+    },
+    {
+      "id": "eb-base-01",
+      "scene": "FloorPlan12",
+      "instruction": "navigate to the Pot in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 0.6000000238418579,
+          "y": 0.9799999594688416,
+          "z": 2.9000000953674316
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Pot|-00.82|+00.93|+00.82",
+        "type": "Pot",
+        "position": {
+          "x": -0.8179976940155029,
+          "y": 0.9287622570991516,
+          "z": 0.8159939646720886
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 1,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      },
+      "development_case": "visible_far"
+    },
+    {
+      "id": "eb-base-03",
+      "scene": "FloorPlan14",
+      "instruction": "navigate to the Pot in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -0.10000000149011612,
+          "y": 0.9009991884231567,
+          "z": 2.5
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Pot|+01.53|+00.91|+00.06",
+        "type": "Pot",
+        "position": {
+          "x": 1.5345737934112549,
+          "y": 0.9103997349739075,
+          "z": 0.058767713606357574
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 3,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      },
+      "development_case": "visible_far"
+    },
+    {
+      "id": "eb-base-04",
+      "scene": "FloorPlan15",
+      "instruction": "navigate to the Pot in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": -0.19999992847442627,
+          "y": 0.914953351020813,
+          "z": 2.799999952316284
+        },
+        "yaw": 270.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Pot|-03.14|+00.96|+02.37",
+        "type": "Pot",
+        "position": {
+          "x": -3.144001007080078,
+          "y": 0.9634929895401001,
+          "z": 2.3740131855010986
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 4,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      },
+      "development_case": "normal_arrival"
+    },
+    {
+      "id": "eb-base-05",
+      "scene": "FloorPlan16",
+      "instruction": "navigate to the Cup in the room and be as close as possible to it",
+      "start": {
+        "position": {
+          "x": 0.7000000476837158,
+          "y": 0.9037266969680786,
+          "z": 2.700000047683716
+        },
+        "yaw": 180.0,
+        "horizon": 0.0
+      },
+      "target": {
+        "object_ids": "Cup|-00.46|+01.02|+00.42",
+        "type": "Cup",
+        "position": {
+          "x": -0.46001094579696655,
+          "y": 1.0187097787857056,
+          "z": 0.4222820997238159
+        }
+      },
+      "arrival_m": 1.0,
+      "source": {
+        "revision": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+        "split": "base",
+        "index": 5,
+        "sha256": "6b575621a6b15e90e1040dd86d661a5e1ee70134f42fd7f3d61706347449c55a"
+      },
+      "development_case": "normal_arrival"
+    }
+  ]
+}

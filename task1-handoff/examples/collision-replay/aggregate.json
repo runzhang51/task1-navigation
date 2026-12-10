@@ -1,0 +1,19 @@
+{
+  "tasks": 1,
+  "totals": {
+    "success": 0,
+    "path_m": 0.2500000000000018,
+    "illegal_outputs": 0,
+    "blocked_actions": 1,
+    "invalid_actions": 1,
+    "model_calls": 0,
+    "early_stop": 1
+  },
+  "success_rate": 0.0,
+  "early_stop_rate": 1.0,
+  "mean_path_m": 0.2500000000000018,
+  "mean_model_calls": 0.0,
+  "terminations": {
+    "stop": 1
+  }
+}
